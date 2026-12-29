@@ -1,0 +1,34 @@
+# Build outputs
+target/
+*.class
+*.log
+
+# Python virtual environment and cache
+python/.venv/
+python/__pycache__/
+*.pyc
+
+# Generated data and models (reproducible via scripts)
+data/*.parquet
+data/*.jsonl
+data/*.json
+data/*.mmap
+data/certificates/
+data/manifests/
+models/*.onnx
+models/*.json
+benchmarks/cert-run*/
+benchmarks/cert-profile-json/
+
+# Frontend dependencies and build
+ui/node_modules/
+ui/dist/
+dist-demo/
+
+# Misc leftover tool files
+.jqwik-database
+
+# IDE files
+.idea/
+.vscode/
+*.iml

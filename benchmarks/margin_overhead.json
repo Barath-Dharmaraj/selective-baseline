@@ -1,0 +1,9 @@
+{
+  "events" : 16384,
+  "batchSize" : 256,
+  "nTrees" : 100,
+  "nsPerEventWithoutMargins" : 11303.143310546875,
+  "nsPerEventWithMargins" : 11769.000244140625,
+  "overheadNsPerEvent" : 465.85693359375,
+  "overheadPct" : 4.121481262288009
+}
